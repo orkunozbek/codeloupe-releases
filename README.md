@@ -39,16 +39,16 @@ The PR screen has a lens column on the left, the content in the middle, and call
 | Lens | What it shows |
 | --- | --- |
 | **Description** | The PR's title, description, images and videos, and what people wrote. |
-| **Impact map** | Changed symbols laid out by module, with what calls them and what they call. |
-| **Change Tree** | The diff as `Module › Type › method`, each node with its before and after, callers, callees and related tests. |
+| **Impact map** | The whole PR before you read any diff: changed code grouped by module, most logic first, and the code that calls it. Pick something to follow its callers hop by hop. |
+| **Change Tree** | The diff as `Module › Type › method`. Pick a node to see its before and after side by side, its callers and callees, and related tests. |
 | **Bot findings** | Review-bot comments attached to the symbols they refer to, to triage one by one. |
 
 Turn on **Settings › General › Lenses › Show Read first, Intent and Architecture** for three more:
 
 | Lens | What it shows |
 | --- | --- |
-| **Read first** | Hunks ranked by signal: business logic up front, boilerplate at the back. |
-| **Intent** | The gap between what the description says and what the diff actually changed. |
+| **Read first** | Hunks in reading order by signal: logic up front, low-signal ones folded at the bottom. You can reorder them. |
+| **Intent** | What the PR says next to what the diff changed, gaps first. Matching is by name, so a gap is a question for the author, not a finding. |
 | **Architecture** | What changed in the shape of the code: new libraries, new dependencies between parts of the code, migrations and code moving between modules. |
 
 Swift, Kotlin, Java and TypeScript are parsed into symbols; other files show as a plain diff.
