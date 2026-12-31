@@ -13,9 +13,16 @@ This repository holds the signed, notarized builds and the update feed. The app'
 
 ### Connect GitHub (optional)
 
-- If you are signed in with the GitHub CLI (`gh auth login`), CodeLoupe uses that login and there is nothing to set up.
-- Or paste a personal access token in **Settings › General › GitHub**. It is stored in your login Keychain. Read access is enough to review; sending a review from the app needs **Pull requests: write**.
-- Without a token, CodeLoupe still reviews your local branches straight from each clone and asks GitHub nothing; the branch's commit messages stand in for the description.
+**Local only.** With no GitHub connection, CodeLoupe reviews your local branches straight from each clone and asks GitHub nothing. The branch's commit messages stand in for the description.
+
+**Through GitHub.** Sign in with the GitHub CLI (`gh auth login`) and CodeLoupe uses that login, with nothing else to set up. Instead of gh, you can paste a personal access token in **Settings › General › GitHub**; it is stored in your login Keychain. Connected, you also get:
+
+- Pull requests: open any PR by its URL, and see your repositories' open PRs on the Open screen.
+- The PR's own title and description, which the Description and Intent lenses read.
+- Review-bot findings (Cursor Bugbot first) and people's comments, pinned to the code they talk about.
+- **Send review…**, to post your comments, replies and verdict, and **Merge…**, to see what GitHub says about merging.
+
+Read access is enough to review. Sending a review from the app needs **Pull requests: write**.
 
 ## Use
 
